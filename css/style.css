@@ -5153,3 +5153,67 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==========================================================================
+   ENLARGED PROMEDIA LOGO & ALARABY × PROMEDIA TOP LOCKUP POLISH
+   ========================================================================== */
+.wt-alaraby-top-banner {
+  font-size: 1.25rem;
+  padding: 0.75rem 2rem;
+  margin-bottom: 1.15rem;
+  letter-spacing: 0.02em;
+}
+
+.wt-alaraby-x {
+  color: var(--accent-orange);
+  font-weight: 900;
+  margin-inline: 0.35rem;
+}
+
+.promedia-logo-wrap {
+  padding: 1.85rem 3.5rem !important;
+  border-radius: 24px !important;
+  margin-bottom: 0.9rem !important;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.48), 0 0 42px rgba(255, 122, 0, 0.22) !important;
+}
+
+.promedia-hero-logo {
+  max-height: 185px !important;
+  min-height: 135px !important;
+  width: auto !important;
+  max-width: min(82vw, 460px) !important;
+  object-fit: contain;
+}
+
+.promedia-presents-badge {
+  margin-bottom: 0.35rem !important;
+}
+
+.nav-brand-group {
+  gap: 0.45rem;
+}
+
+.nav-brand-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .wt-alaraby-top-banner {
+    font-size: 1rem;
+    padding: 0.6rem 1.25rem;
+  }
+  .promedia-logo-wrap {
+    padding: 1.25rem 2rem !important;
+    border-radius: 18px !important;
+  }
+  .promedia-hero-logo {
+    max-height: 130px !important;
+    min-height: 92px !important;
+    max-width: 76vw !important;
+  }
+  .nav-brand-title {
+    font-size: 0.84rem;
+  }
+}
