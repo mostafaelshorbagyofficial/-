@@ -19,7 +19,7 @@ const mimeTypes = {
 };
 
 const server = http.createServer((req, res) => {
-  let reqPath = decodeURIComponent(req.url.split("?")[0]);
+  const reqPath = decodeURIComponent(req.url.split("?")[0]);
   let filePath = path.join(root, reqPath);
 
   if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) {
@@ -32,10 +32,32 @@ const server = http.createServer((req, res) => {
       res.end("404 Not Found");
       return;
     }
+
     const ext = path.extname(filePath).toLowerCase();
     const contentType = mimeTypes[ext] || "application/octet-stream";
-    res.writeHead(200, { "Content-Type": contentType });
-    fs.createReadStream(filePath).pipe(res);
+    const range = req.headers.range;
+
+    if (range) {
+      const parts = range.replace(/bytes=/, "").split("-");
+      const start = parseInt(parts[0], 10);
+      const end = parts[1] ? parseInt(parts[1], 10) : stats.size - 1;
+      const chunkSize = end - start + 1;
+
+      res.writeHead(206, {
+        "Content-Range": `bytes ${start}-${end}/${stats.size}`,
+        "Accept-Ranges": "bytes",
+        "Content-Length": chunkSize,
+        "Content-Type": contentType
+      });
+      fs.createReadStream(filePath, { start, end }).pipe(res);
+    } else {
+      res.writeHead(200, {
+        "Content-Length": stats.size,
+        "Accept-Ranges": "bytes",
+        "Content-Type": contentType
+      });
+      fs.createReadStream(filePath).pipe(res);
+    }
   });
 });
 

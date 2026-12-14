@@ -77,7 +77,7 @@
 
   <main class="presentation-wrapper">
 
-    <!-- 00 — PROMEDIA OPENING SCREEN -->
+    <!-- 00 — PROMEDIA OPENING SCREEN & OFFICIAL PROMO -->
     <section class="promedia-intro-section" id="promedia-intro">
       <div class="promedia-bg-glow"></div>
       <div class="slide-container">
@@ -93,6 +93,17 @@
 
           <div class="promedia-presents-badge">
             <span class="lang-ar">بروميديا للإنتاج الإعلامي والتسويق • مصر • باريس • أكثر من 20 عامًا من الخبرة</span><span class="lang-en">PROMEDIA PRODUCTION & MARKETING • EGYPT • PARIS • 20+ YEARS OF EXPERIENCE</span>
+          </div>
+
+          <!-- OFFICIAL PROMEDIA PROMO VIDEO PLAYER DIRECTLY UNDER PROMEDIA -->
+          <div class="wt-promo-video-shell">
+            <div class="wt-promo-video-topbar">
+              <span><i class="fa-solid fa-film"></i><span class="lang-ar">برومو بروميديا الرسمي</span><span class="lang-en">OFFICIAL PROMEDIA PROMO</span></span>
+              <span style="font-size: 0.76rem; color: var(--warm-cream);"><span class="lang-ar">اضغط للتشغيل</span><span class="lang-en">PRESS TO PLAY</span></span>
+            </div>
+            <video class="wt-promo-video-el" controls playsinline webkit-playsinline="true" preload="metadata" poster="assets/scenes/cover_europe.jpg">
+              <source src="assets/video/promedia-promo.mp4" type="video/mp4">
+            </video>
           </div>
 
           <h1 class="promedia-hero-title"><span class="lang-ar">وَشّ تاني</span><span class="lang-en">WESH TANY</span></h1>
@@ -439,68 +450,84 @@
 
         <div class="wt-presenters-grid">
           <div class="wt-presenter-card">
-            <div class="wt-presenter-head">
-              <div class="wt-presenter-avatar" data-gallery-src="assets/elhagan/mohamed-el-hagan.jpg" data-gallery-title-ar="محمد الهجان — مخرج ومقدم البرنامج" data-gallery-title-en="Mohamed Elhagan — Director & Co-Host">
-                <img src="assets/elhagan/mohamed-el-hagan.jpg" alt="Mohamed Elhagan" loading="lazy">
-              </div>
-              <div>
-                <div style="color: var(--accent-orange); font-size: 0.78rem; font-weight: 800;"><span class="lang-ar">قيادة الحوار والسياق التحريري</span><span class="lang-en">EDITORIAL & INTERVIEW LEAD</span></div>
-                <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--primary-blue-dark);"><span class="lang-ar">محمد الهجان</span><span class="lang-en">Mohamed Elhagan</span></h3>
+            <div class="wt-presenter-hero-photo" data-gallery-src="assets/elhagan/mohamed-el-hagan.jpg" data-gallery-title-ar="محمد الهجان — مخرج ومقدم البرنامج" data-gallery-title-en="Mohamed Elhagan — Director & Co-Host">
+              <img src="assets/elhagan/mohamed-el-hagan.jpg" alt="Mohamed Elhagan" loading="lazy">
+              <div class="wt-presenter-hero-overlay">
+                <span class="wt-presenter-role-tag"><span class="lang-ar">قيادة الحوار والسياق التحريري</span><span class="lang-en">EDITORIAL & INTERVIEW LEAD</span></span>
+                <h3 class="wt-presenter-hero-name"><span class="lang-ar">محمد الهجان</span><span class="lang-en">Mohamed Elhagan</span></h3>
               </div>
             </div>
-            <p class="wt-presenter-bio">
-              <span class="lang-ar">مخرج وصانع محتوى بخبرة طويلة في الإعلام والإنتاج والتدريس الأكاديمي، يتخصص في الأعمال والقيادة والسفر والتأثير المجتمعي، ويربط بين الجودة الإنتاجية العالية ولغة الشباب.</span><span class="lang-en">Director and content creator with extensive experience in media production and academic lecturing, specializing in business, leadership, travel, and social impact.</span>
-            </p>
-            <div class="wt-presenter-reach">
-              <span class="wt-presenter-reach-num">+2M</span>
-              <span class="wt-presenter-reach-lbl"><span class="lang-ar">متابع عبر منصات التواصل الاجتماعي (إنستغرام + فيسبوك)</span><span class="lang-en">Cross-Platform Followers (Instagram & Facebook)</span></span>
-            </div>
-            <ul class="wt-list-bullets">
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">قيادة الحوار وطرح الأسئلة الأساسية.</span><span class="lang-en">Leads conversations and poses the core questions.</span></span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">تقديم خلفية القضية وربطها بالسياق العام.</span><span class="lang-en">Frames each issue within its broader historical and social context.</span></span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">فتح النقاش مع الشخصيات والخبراء.</span><span class="lang-en">Opens deep discussions with local characters and experts.</span></span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">الوصول إلى الأسئلة التي تتجاوز الانطباع الأول.</span><span class="lang-en">Pushes past first impressions to reach deeper truths.</span></span></li>
-            </ul>
-            <div class="wt-social-row">
-              <a href="https://www.instagram.com/m.ellhagan" target="_blank" rel="noopener noreferrer" class="wt-social-link ig">
-                <i class="fa-brands fa-instagram"></i><span><span class="lang-ar">إنستغرام الهجان</span><span class="lang-en">Instagram (@m.ellhagan)</span></span>
-              </a>
-              <a href="https://www.facebook.com/MohamedElhaganPromedia" target="_blank" rel="noopener noreferrer" class="wt-social-link fb">
-                <i class="fa-brands fa-facebook-f"></i><span><span class="lang-ar">فيسبوك الهجان</span><span class="lang-en">Facebook Page</span></span>
-              </a>
+            <div class="wt-presenter-body">
+              <p class="wt-presenter-bio">
+                <span class="lang-ar">مخرج وصانع محتوى بخبرة طويلة في الإعلام والإنتاج والتدريس الأكاديمي، يتخصص في الأعمال والقيادة والسفر والتأثير المجتمعي، ويربط بين الجودة الإنتاجية العالية ولغة الشباب.</span><span class="lang-en">Director and content creator with extensive experience in media production and academic lecturing, specializing in business, leadership, travel, and social impact.</span>
+              </p>
+              <div class="wt-presenter-reach">
+                <span class="wt-presenter-reach-num">+2M</span>
+                <span class="wt-presenter-reach-lbl"><span class="lang-ar">متابع عبر منصات التواصل الاجتماعي (إنستغرام + فيسبوك)</span><span class="lang-en">Cross-Platform Followers (Instagram & Facebook)</span></span>
+              </div>
+              <ul class="wt-list-bullets" style="margin-bottom: 1.25rem;">
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">قيادة الحوار وطرح الأسئلة الأساسية.</span><span class="lang-en">Leads conversations and poses the core questions.</span></span></li>
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">تقديم خلفية القضية وربطها بالسياق العام.</span><span class="lang-en">Frames each issue within its broader historical and social context.</span></span></li>
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">فتح النقاش مع الشخصيات والخبراء.</span><span class="lang-en">Opens deep discussions with local characters and experts.</span></span></li>
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">الوصول إلى الأسئلة التي تتجاوز الانطباع الأول.</span><span class="lang-en">Pushes past first impressions to reach deeper truths.</span></span></li>
+              </ul>
+              <div class="wt-social-grid">
+                <a href="https://www.instagram.com/m.ellhagan" target="_blank" rel="noopener noreferrer" class="wt-social-card-btn ig">
+                  <span class="wt-social-card-icon"><i class="fa-brands fa-instagram"></i></span>
+                  <span class="wt-social-card-meta">
+                    <span class="wt-social-card-title"><span class="lang-ar">إنستغرام الهجان</span><span class="lang-en">Instagram</span></span>
+                    <span class="wt-social-card-handle">@m.ellhagan</span>
+                  </span>
+                </a>
+                <a href="https://www.facebook.com/MohamedElhaganPromedia" target="_blank" rel="noopener noreferrer" class="wt-social-card-btn fb">
+                  <span class="wt-social-card-icon"><i class="fa-brands fa-facebook-f"></i></span>
+                  <span class="wt-social-card-meta">
+                    <span class="wt-social-card-title"><span class="lang-ar">فيسبوك الهجان</span><span class="lang-en">Facebook</span></span>
+                    <span class="wt-social-card-handle">MohamedElhaganPromedia</span>
+                  </span>
+                </a>
+              </div>
             </div>
           </div>
 
           <div class="wt-presenter-card">
-            <div class="wt-presenter-head">
-              <div class="wt-presenter-avatar" data-gallery-src="assets/mazen/elzozaat-portrait.jpg" data-gallery-title-ar="الزوزات (مازن ومعاذ) — مقدمو التجارب الميدانية" data-gallery-title-en="El Zozaat (Mazen & Moaz) — Field Experience & Human Pulse">
-                <img src="assets/mazen/elzozaat-portrait.jpg" alt="El Zozaat" loading="lazy">
-              </div>
-              <div>
-                <div style="color: var(--accent-orange); font-size: 0.78rem; font-weight: 800;"><span class="lang-ar">التجارب الميدانية والتفاعل الإنساني</span><span class="lang-en">FIELD EXPERIENCE & HUMAN PULSE</span></div>
-                <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--primary-blue-dark);"><span class="lang-ar">الزوزات (مازن ومعاذ)</span><span class="lang-en">El Zozaat (Mazen & Moaz)</span></h3>
+            <div class="wt-presenter-hero-photo" data-gallery-src="assets/mazen/elzozaat-portrait.jpg" data-gallery-title-ar="الزوزات (مازن ومعاذ) — مقدمو التجارب الميدانية" data-gallery-title-en="El Zozaat (Mazen & Moaz) — Field Experience & Human Pulse">
+              <img src="assets/mazen/elzozaat-portrait.jpg" alt="El Zozaat" loading="lazy">
+              <div class="wt-presenter-hero-overlay">
+                <span class="wt-presenter-role-tag"><span class="lang-ar">التجارب الميدانية والتفاعل الإنساني</span><span class="lang-en">FIELD EXPERIENCE & HUMAN PULSE</span></span>
+                <h3 class="wt-presenter-hero-name"><span class="lang-ar">الزوزات (مازن ومعاذ)</span><span class="lang-en">El Zozaat (Mazen & Moaz)</span></h3>
               </div>
             </div>
-            <p class="wt-presenter-bio">
-              <span class="lang-ar">أخوان وصانعا محتوى نجحا في بناء قاعدة جماهيرية ضخمة في الترفيه والسفر وأسلوب الحياة، وتُعد الكيمياء الحقيقية بينهما وعفويتهما أمام الكاميرا من أقوى عناصر جذب المشاهد.</span><span class="lang-en">Two brothers and leading creators who built a massive loyal community across entertainment, travel, and lifestyle through authentic chemistry and spontaneous on-camera presence.</span>
-            </p>
-            <div class="wt-presenter-reach">
-              <span class="wt-presenter-reach-num">+9.7M</span>
-              <span class="wt-presenter-reach-lbl"><span class="lang-ar">متابع عبر المنصات (تيك توك 3.7M • فيسبوك 4.6M • إنستغرام 1.4M)</span><span class="lang-en">Followers (TikTok 3.7M • Facebook 4.6M • Instagram 1.4M)</span></span>
-            </div>
-            <ul class="wt-list-bullets">
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">خوض التجارب الميدانية والتفاعل مع المجتمع.</span><span class="lang-en">Takes on field experiments and engages directly with local communities.</span></span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">طرح الأسئلة العفوية من منظور المشاهد.</span><span class="lang-en">Asks spontaneous, relatable questions from the viewer’s perspective.</span></span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">اكتشاف تفاصيل الحياة اليومية.</span><span class="lang-en">Uncovers the small, revealing details of everyday life.</span></span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">تقديم المواقف الإنسانية والكوميدية الطبيعية.</span><span class="lang-en">Brings out authentic human moments and natural humor.</span></span></li>
-            </ul>
-            <div class="wt-social-row">
-              <a href="https://www.instagram.com/elzuzzat/" target="_blank" rel="noopener noreferrer" class="wt-social-link ig">
-                <i class="fa-brands fa-instagram"></i><span><span class="lang-ar">إنستغرام الزوزات</span><span class="lang-en">Instagram (@elzuzzat)</span></span>
-              </a>
-              <a href="https://www.facebook.com/share/18ioNsVEMH/" target="_blank" rel="noopener noreferrer" class="wt-social-link fb">
-                <i class="fa-brands fa-facebook-f"></i><span><span class="lang-ar">فيسبوك الزوزات</span><span class="lang-en">Facebook Page</span></span>
-              </a>
+            <div class="wt-presenter-body">
+              <p class="wt-presenter-bio">
+                <span class="lang-ar">أخوان وصانعا محتوى نجحا في بناء قاعدة جماهيرية ضخمة في الترفيه والسفر وأسلوب الحياة، وتُعد الكيمياء الحقيقية بينهما وعفويتهما أمام الكاميرا من أقوى عناصر جذب المشاهد.</span><span class="lang-en">Two brothers and leading creators who built a massive loyal community across entertainment, travel, and lifestyle through authentic chemistry and spontaneous on-camera presence.</span>
+              </p>
+              <div class="wt-presenter-reach">
+                <span class="wt-presenter-reach-num">+9.7M</span>
+                <span class="wt-presenter-reach-lbl"><span class="lang-ar">متابع عبر المنصات (تيك توك 3.7M • فيسبوك 4.6M • إنستغرام 1.4M)</span><span class="lang-en">Followers (TikTok 3.7M • Facebook 4.6M • Instagram 1.4M)</span></span>
+              </div>
+              <ul class="wt-list-bullets" style="margin-bottom: 1.25rem;">
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">خوض التجارب الميدانية والتفاعل مع المجتمع.</span><span class="lang-en">Takes on field experiments and engages directly with local communities.</span></span></li>
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">طرح الأسئلة العفوية من منظور المشاهد.</span><span class="lang-en">Asks spontaneous, relatable questions from the viewer’s perspective.</span></span></li>
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">اكتشاف تفاصيل الحياة اليومية.</span><span class="lang-en">Uncovers the small, revealing details of everyday life.</span></span></li>
+                <li><i class="fa-solid fa-circle-check"></i><span><span class="lang-ar">تقديم المواقف الإنسانية والكوميدية الطبيعية.</span><span class="lang-en">Brings out authentic human moments and natural humor.</span></span></li>
+              </ul>
+              <div class="wt-social-grid">
+                <a href="https://www.instagram.com/elzuzzat/" target="_blank" rel="noopener noreferrer" class="wt-social-card-btn ig">
+                  <span class="wt-social-card-icon"><i class="fa-brands fa-instagram"></i></span>
+                  <span class="wt-social-card-meta">
+                    <span class="wt-social-card-title"><span class="lang-ar">إنستغرام الزوزات</span><span class="lang-en">Instagram</span></span>
+                    <span class="wt-social-card-handle">@elzuzzat</span>
+                  </span>
+                </a>
+                <a href="https://www.facebook.com/share/18ioNsVEMH/" target="_blank" rel="noopener noreferrer" class="wt-social-card-btn fb">
+                  <span class="wt-social-card-icon"><i class="fa-brands fa-facebook-f"></i></span>
+                  <span class="wt-social-card-meta">
+                    <span class="wt-social-card-title"><span class="lang-ar">فيسبوك الزوزات</span><span class="lang-en">Facebook</span></span>
+                    <span class="wt-social-card-handle">El Zozaat Official</span>
+                  </span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -1710,59 +1737,15 @@
           </div>
         </div>
 
-        <!-- PROMEDIA PROMO & FIELD PRODUCTION REELS SHOWCASE -->
-        <div class="wt-promo-showcase-box">
-          <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
-            <div>
-              <div style="color: var(--accent-orange); font-size: 0.8rem; font-weight: 800; margin-bottom: 0.25rem;"><span class="lang-ar">برومو ونماذج الإنتاج الميداني</span><span class="lang-en">PROMEDIA PROMO & FIELD SHOWREEL</span></div>
-              <h3 style="font-size: 1.35rem; font-weight: 800; color: #fff; margin: 0;"><span class="lang-ar">شاهد نماذج حقيقية من بروموهات وإنتاجات بروميديا الميدانية</span><span class="lang-en">Watch Real Field Production Promos & Showreels by ProMedia</span></h3>
-            </div>
-          </div>
+        <!-- OFFICIAL PROMEDIA PROMO PLAYER -->
+        <div class="wt-promo-showcase-box" style="text-align: center;">
+          <div style="color: var(--accent-orange); font-size: 0.82rem; font-weight: 800; margin-bottom: 0.25rem;"><span class="lang-ar">برومو بروميديا الرسمي</span><span class="lang-en">OFFICIAL PROMEDIA PROMO</span></div>
+          <h3 style="font-size: 1.35rem; font-weight: 800; color: #fff; margin: 0 0 1.25rem 0;"><span class="lang-ar">شاهد برومو شركة بروميديا للإنتاج الإعلامي والتسويق</span><span class="lang-en">Watch the Official ProMedia Production & Marketing Showreel</span></h3>
 
-          <div class="wt-promo-grid">
-            <a href="https://www.instagram.com/reel/DTBjTeCjHM5/?stkn=dDJ6NzQ5dnFrajl4" target="_blank" rel="noopener noreferrer" class="wt-promo-card">
-              <div class="wt-promo-thumb">
-                <img src="assets/scenes/ep03_berlin.jpg" alt="Germany Field Production" loading="lazy">
-                <div class="wt-promo-play"><span><i class="fa-solid fa-play"></i></span></div>
-              </div>
-              <div class="wt-promo-meta">
-                <div class="wt-promo-tag"><span class="lang-ar">برومو ميداني • أوروبا</span><span class="lang-en">FIELD PROMO • EUROPE</span></div>
-                <div class="wt-promo-title"><span class="lang-ar">توثيق ميداني — ألمانيا</span><span class="lang-en">Field Production — Germany</span></div>
-              </div>
-            </a>
-
-            <a href="https://www.instagram.com/reel/DTStC9fDFQM/?stkn=MW5qNnBjbTdqcnZ2Zg==" target="_blank" rel="noopener noreferrer" class="wt-promo-card">
-              <div class="wt-promo-thumb">
-                <img src="assets/scenes/ep04_paris.jpg" alt="France Field Production" loading="lazy">
-                <div class="wt-promo-play"><span><i class="fa-solid fa-play"></i></span></div>
-              </div>
-              <div class="wt-promo-meta">
-                <div class="wt-promo-tag"><span class="lang-ar">برومو ميداني • أوروبا</span><span class="lang-en">FIELD PROMO • EUROPE</span></div>
-                <div class="wt-promo-title"><span class="lang-ar">توثيق ميداني — فرنسا</span><span class="lang-en">Field Production — France</span></div>
-              </div>
-            </a>
-
-            <a href="https://www.instagram.com/reel/DT-uFqhiIgf/?stkn=cDR5MXZweXk5eGdj" target="_blank" rel="noopener noreferrer" class="wt-promo-card">
-              <div class="wt-promo-thumb">
-                <img src="assets/scenes/cover_europe.jpg" alt="Europe Highlights" loading="lazy">
-                <div class="wt-promo-play"><span><i class="fa-solid fa-play"></i></span></div>
-              </div>
-              <div class="wt-promo-meta">
-                <div class="wt-promo-tag"><span class="lang-ar">ملخص بصري • أوروبا</span><span class="lang-en">HIGHLIGHT REEL • EUROPE</span></div>
-                <div class="wt-promo-title"><span class="lang-ar">أبرز لقطات الجولات الأوروبية</span><span class="lang-en">European Production Highlights</span></div>
-              </div>
-            </a>
-
-            <a href="https://www.instagram.com/reel/DJbsIlFt7pt/?stkn=MWFwbTR3M2M4Yjg0cw==" target="_blank" rel="noopener noreferrer" class="wt-promo-card">
-              <div class="wt-promo-thumb">
-                <img src="assets/scenes/exec_summary.jpg" alt="International Series Promo" loading="lazy">
-                <div class="wt-promo-play"><span><i class="fa-solid fa-play"></i></span></div>
-              </div>
-              <div class="wt-promo-meta">
-                <div class="wt-promo-tag"><span class="lang-ar">برومو انطلاقة الموسم</span><span class="lang-en">SEASON LAUNCH PROMO</span></div>
-                <div class="wt-promo-title"><span class="lang-ar">الانطلاقة الجماهيرية الميدانية</span><span class="lang-en">Viral Field Production Launch</span></div>
-              </div>
-            </a>
+          <div class="wt-promo-video-shell" style="margin: 0 auto;">
+            <video class="wt-promo-video-el" controls playsinline webkit-playsinline="true" preload="metadata" poster="assets/scenes/exec_summary.jpg">
+              <source src="assets/video/promedia-promo.mp4" type="video/mp4">
+            </video>
           </div>
         </div>
       </div>
