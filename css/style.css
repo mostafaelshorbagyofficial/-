@@ -4717,3 +4717,227 @@ body {
     height: 68px;
   }
 }
+
+
+/* ==========================================================================
+   EXTERNAL ALARABY HEADER BADGE, PRESENTER ACCOUNTS & PROMEDIA PROMO SHOWCASE
+   ========================================================================== */
+.wt-alaraby-top-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.65rem 1.65rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(255, 122, 0, 0.2), rgba(47, 58, 141, 0.35));
+  border: 1.5px solid var(--accent-orange);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 28px rgba(255, 122, 0, 0.25);
+}
+
+.wt-alaraby-top-banner i {
+  color: var(--accent-orange);
+}
+
+.wt-presenter-bio {
+  font-size: 0.92rem;
+  color: var(--text-dark-secondary);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.wt-presenter-reach {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 1rem;
+  border-radius: 12px;
+  background: var(--primary-blue-muted);
+  border: 1px solid var(--primary-blue-border);
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.wt-presenter-reach-num {
+  font-family: var(--font-en-display);
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--accent-orange);
+  line-height: 1;
+}
+
+.wt-presenter-reach-lbl {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--primary-blue-dark);
+}
+
+.wt-social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(47, 58, 141, 0.12);
+}
+
+.wt-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff;
+  transition: var(--transition-fast);
+}
+
+.wt-social-link.ig {
+  background: linear-gradient(135deg, #E1306C, #F77737);
+}
+
+.wt-social-link.fb {
+  background: #1877F2;
+}
+
+.wt-social-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
+}
+
+.wt-promedia-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.wt-promedia-stat {
+  background: var(--primary-blue-muted);
+  border: 1px solid var(--primary-blue-border);
+  border-radius: 12px;
+  padding: 0.85rem;
+  text-align: center;
+}
+
+.wt-promedia-stat-val {
+  font-family: var(--font-en-display);
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: var(--accent-orange);
+  line-height: 1.2;
+}
+
+.wt-promedia-stat-lbl {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--primary-blue-dark);
+  margin-top: 0.2rem;
+}
+
+.wt-promo-showcase-box {
+  margin-top: 1.75rem;
+  background: linear-gradient(135deg, var(--bg-cinematic), var(--primary-blue-deeper));
+  border: 1px solid rgba(255, 122, 0, 0.35);
+  border-radius: 18px;
+  padding: 1.75rem;
+  color: #fff;
+}
+
+.wt-promo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.wt-promo-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #fff;
+  transition: var(--transition-fast);
+}
+
+.wt-promo-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-orange);
+  background: rgba(255, 122, 0, 0.12);
+}
+
+.wt-promo-thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.wt-promo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.wt-promo-play {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 14, 27, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wt-promo-play span {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent-orange);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  box-shadow: 0 0 20px rgba(255, 122, 0, 0.55);
+}
+
+.wt-promo-meta {
+  padding: 0.85rem 1rem;
+}
+
+.wt-promo-tag {
+  font-size: 0.74rem;
+  color: var(--warm-cream);
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.wt-promo-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+@media (max-width: 992px) {
+  .wt-promo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .wt-promedia-stats-row,
+  .wt-promo-grid {
+    grid-template-columns: 1fr;
+  }
+  .wt-alaraby-top-banner {
+    font-size: 0.92rem;
+    padding: 0.55rem 1.1rem;
+  }
+}

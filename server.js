@@ -13,7 +13,9 @@ const mimeTypes = {
   ".jpg": "image/jpeg",
   ".png": "image/png",
   ".svg": "image/svg+xml",
-  ".json": "application/json"
+  ".json": "application/json",
+  ".mp4": "video/mp4",
+  ".webp": "image/webp"
 };
 
 const server = http.createServer((req, res) => {
