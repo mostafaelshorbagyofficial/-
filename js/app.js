@@ -47,8 +47,8 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const pageTitles = {
-    ar: 'وَشّ تاني — مقترح برنامج وثائقي اجتماعي للتلفزيون العربي',
-    en: 'WESH TANY — Social Documentary Proposal for Alaraby TV'
+    ar: 'التلفزيون العربي × بروميديا | وَشّ تاني',
+    en: 'ALARABY TV × PROMEDIA | WESH TANY'
   };
 
   function setLanguage(lang) {
