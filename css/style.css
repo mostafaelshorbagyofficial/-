@@ -4,7 +4,7 @@
    Editorial • Film Deck • Luxury Travel • Human Storytelling
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap');
 
 :root {
   /* Official Brand Identity & Color System */
@@ -45,11 +45,11 @@
   --text-light-secondary: #C8CDDC;
   --text-light-muted: #8E96AB;
 
-  /* Typography Fonts */
-  --font-ar-primary: 'Alexandria', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-ar-serif: 'Amiri', serif;
-  --font-en-display: 'Outfit', sans-serif;
-  --font-en-sans: 'Plus Jakarta Sans', sans-serif;
+  /* Typography Fonts — Unified Broadcast Editorial System */
+  --font-ar-primary: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ar-serif: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-en-display: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-en-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
   /* Transitions & Shadows */
   --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
@@ -5349,4 +5349,118 @@ body {
     overflow-wrap: break-word;
     word-wrap: break-word;
   }
+}
+
+
+/* ==========================================================================
+   UNIFIED BROADCAST TYPOGRAPHY NORMALIZATION (IBM PLEX SANS ARABIC / SANS)
+   Zero font mismatches, zero harsh weight/size jumps, crisp mobile & desktop
+   ========================================================================== */
+html[lang="ar"],
+html[lang="ar"] body,
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] p,
+html[lang="ar"] span,
+html[lang="ar"] a,
+html[lang="ar"] button,
+html[lang="ar"] td,
+html[lang="ar"] th,
+html[lang="ar"] li,
+html[lang="ar"] blockquote {
+  font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  letter-spacing: 0 !important;
+  font-style: normal !important;
+}
+
+html[lang="en"],
+html[lang="en"] body,
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] h3,
+html[lang="en"] h4,
+html[lang="en"] p,
+html[lang="en"] span,
+html[lang="en"] a,
+html[lang="en"] button,
+html[lang="en"] td,
+html[lang="en"] th,
+html[lang="en"] li,
+html[lang="en"] blockquote {
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-style: normal !important;
+}
+
+/* Balanced, consistent type scale without jarring jumps */
+.promedia-hero-title {
+  font-size: clamp(2.1rem, 4.2vw, 3.2rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+}
+
+.cover-main-title {
+  font-size: clamp(2rem, 4vw, 3.1rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+}
+
+.slide-title-arabic {
+  font-size: clamp(1.55rem, 2.8vw, 2.25rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+}
+
+.slide-subtitle,
+.cover-tagline,
+.promedia-hero-sub {
+  font-size: clamp(0.98rem, 1.35vw, 1.12rem) !important;
+  font-weight: 400 !important;
+  line-height: 1.75 !important;
+}
+
+.wt-card-title,
+.wt-scene-title,
+.wt-city-name {
+  font-weight: 700 !important;
+  line-height: 1.45 !important;
+}
+
+.wt-card-text,
+.wt-scene-desc,
+.wt-presenter-bio,
+.wt-ep-block p,
+.wt-list-bullets li {
+  font-size: 0.96rem !important;
+  font-weight: 400 !important;
+  line-height: 1.75 !important;
+}
+
+.wt-pull-quote {
+  font-size: clamp(1.05rem, 1.5vw, 1.22rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.7 !important;
+}
+
+.wt-presenter-hero-name {
+  font-size: clamp(1.35rem, 2vw, 1.65rem) !important;
+  font-weight: 700 !important;
+}
+
+.wt-kpi-val,
+.wt-presenter-reach-num,
+.wt-promedia-stat-val {
+  font-weight: 700 !important;
+}
+
+/* Preserve Font Awesome icons so they aren't overridden by text font-family */
+i.fa-solid,
+i.fa-regular,
+i.fa-brands {
+  font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+}
+
+i.fa-brands {
+  font-family: "Font Awesome 6 Brands" !important;
 }

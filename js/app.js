@@ -1,5 +1,5 @@
 /**
- * WESH TANY (وَشّ تاني) — DOCUMENTARY PROPOSAL PRESENTATION ENGINE
+ * BEHIND THE SCENE (خلف المشهد) — DOCUMENTARY PROPOSAL PRESENTATION ENGINE
  * Pure Arabic (RTL) & Pure English (LTR) Switcher + Continuous Vertical Scroll
  */
 
@@ -27,16 +27,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const timelineTitles = {
     ar: [
-      '01 الغلاف', '02 الملخص التنفيذي', '03 الفكرة الرئيسية', '04 لماذا وش تاني؟',
+      '01 الغلاف', '02 الملخص التنفيذي', '03 الفكرة الرئيسية', '04 لماذا خلف المشهد؟',
       '05 الرؤية التحريرية', '06 شكل البرنامج', '07 مقدمو البرنامج', '08 البناء الدرامي',
       '09 خريطة الموسم', '10 حلقة 01: لندن', '11 حلقة 02: أمستردام', '12 حلقة 03: برلين',
       '13 حلقة 04: باريس', '14 حلقة 05: روما', '15 حلقة 06: برشلونة', '16 حلقة 07: ستوكهولم',
       '17 حلقة 08: براغ', '18 حلقة 09: أثينا', '19 حلقة 10: زيورخ', '20 حلقة 11: لشبونة',
       '21 حلقة 12: بروكسل', '22 الهوية البصرية', '23 البحث والتدقيق', '24 خطة الإنتاج',
-      '25 الامتداد الرقمي', '26 القيمة للتلفزيون العربي', '27 عن شركة الإنتاج', '28 المقترح ورسالة الإرسال'
+      '25 الامتداد الرقمي', '26 القيمة للتلفزيون العربي', '27 عن بروميديا', '28 المقترح ورسالة الإرسال'
     ],
     en: [
-      '01 Cover', '02 Executive Summary', '03 The Big Idea', '04 Why This Program?',
+      '01 Cover', '02 Executive Summary', '03 The Big Idea', '04 Why Behind the Scene?',
       '05 Editorial Vision', '06 Program Format', '07 The Presenters', '08 Episode Structure',
       '09 Season One Map', '10 Ep 01: London', '11 Ep 02: Amsterdam', '12 Ep 03: Berlin',
       '13 Ep 04: Paris', '14 Ep 05: Rome', '15 Ep 06: Barcelona', '16 Ep 07: Stockholm',
@@ -47,8 +47,8 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const pageTitles = {
-    ar: 'التلفزيون العربي × بروميديا | وَشّ تاني',
-    en: 'ALARABY TV × PROMEDIA | WESH TANY'
+    ar: 'التلفزيون العربي × بروميديا | خلف المشهد',
+    en: 'ALARABY TV × PROMEDIA | BEHIND THE SCENE'
   };
 
   function setLanguage(lang) {
