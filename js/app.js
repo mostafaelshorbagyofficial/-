@@ -28,27 +28,27 @@ document.addEventListener('DOMContentLoaded', () => {
   const timelineTitles = {
     ar: [
       '01 الغلاف', '02 الملخص التنفيذي', '03 الفكرة الرئيسية', '04 لماذا خلف المشهد؟',
-      '05 الرؤية التحريرية', '06 شكل البرنامج', '07 مقدمو البرنامج', '08 البناء الدرامي',
-      '09 خريطة الموسم', '10 حلقة 01: لندن', '11 حلقة 02: أمستردام', '12 حلقة 03: برلين',
-      '13 حلقة 04: باريس', '14 حلقة 05: روما', '15 حلقة 06: برشلونة', '16 حلقة 07: ستوكهولم',
-      '17 حلقة 08: براغ', '18 حلقة 09: أثينا', '19 حلقة 10: زيورخ', '20 حلقة 11: لشبونة',
-      '21 حلقة 12: بروكسل', '22 الهوية البصرية', '23 البحث والتدقيق', '24 خطة الإنتاج',
-      '25 الامتداد الرقمي', '26 القيمة للتلفزيون العربي', '27 عن بروميديا', '28 المقترح ورسالة الإرسال'
+      '05 الرؤية التحريرية', '06 شكل البرنامج', '07 البناء الدرامي',
+      '08 خريطة الموسم', '09 حلقة 01: لندن', '10 حلقة 02: أمستردام', '11 حلقة 03: برلين',
+      '12 حلقة 04: باريس', '13 حلقة 05: روما', '14 حلقة 06: برشلونة', '15 حلقة 07: ستوكهولم',
+      '16 حلقة 08: براغ', '17 حلقة 09: أثينا', '18 حلقة 10: زيورخ', '19 حلقة 11: لشبونة',
+      '20 حلقة 12: بروكسل', '21 الهوية البصرية', '22 البحث والتدقيق', '23 خطة الإنتاج',
+      '24 الامتداد الرقمي', '25 القيمة للجزيرة 360', '26 عن بروميديا', '27 المقترح ورسالة الإرسال'
     ],
     en: [
       '01 Cover', '02 Executive Summary', '03 The Big Idea', '04 Why Behind the Scene?',
-      '05 Editorial Vision', '06 Program Format', '07 The Presenters', '08 Episode Structure',
-      '09 Season One Map', '10 Ep 01: London', '11 Ep 02: Amsterdam', '12 Ep 03: Berlin',
-      '13 Ep 04: Paris', '14 Ep 05: Rome', '15 Ep 06: Barcelona', '16 Ep 07: Stockholm',
-      '17 Ep 08: Prague', '18 Ep 09: Athens', '19 Ep 10: Zurich', '20 Ep 11: Lisbon',
-      '21 Ep 12: Brussels', '22 Visual Identity', '23 Research & Fact Checking', '24 Production Plan',
-      '25 Digital Extensions', '26 Value for Alaraby TV', '27 About ProMedia', '28 Proposal & Cover Letter'
+      '05 Editorial Vision', '06 Program Format', '07 Episode Structure',
+      '08 Season One Map', '09 Ep 01: London', '10 Ep 02: Amsterdam', '11 Ep 03: Berlin',
+      '12 Ep 04: Paris', '13 Ep 05: Rome', '14 Ep 06: Barcelona', '15 Ep 07: Stockholm',
+      '16 Ep 08: Prague', '17 Ep 09: Athens', '18 Ep 10: Zurich', '19 Ep 11: Lisbon',
+      '20 Ep 12: Brussels', '21 Visual Identity', '22 Research & Fact Checking', '23 Production Plan',
+      '24 Digital Extensions', '25 Value for Al Jazeera 360', '26 About ProMedia', '27 Proposal & Cover Letter'
     ]
   };
 
   const pageTitles = {
-    ar: 'التلفزيون العربي × بروميديا | خلف المشهد',
-    en: 'ALARABY TV × PROMEDIA | BEHIND THE SCENE'
+    ar: 'الجزيرة 360 × بروميديا | خلف المشهد',
+    en: 'AL JAZEERA 360 × PROMEDIA | BEHIND THE SCENE'
   };
 
   function setLanguage(lang) {
