@@ -5464,3 +5464,75 @@ i.fa-brands {
 i.fa-brands {
   font-family: "Font Awesome 6 Brands" !important;
 }
+
+
+/* ==========================================================================
+   CO-BRANDED ALARABY TV × PROMEDIA LOGO LOCKUP
+   ========================================================================== */
+.nav-alaraby-logo {
+  height: 30px;
+  width: 30px;
+  border-radius: 7px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  flex-shrink: 0;
+}
+
+.wt-cobrand-lockup {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.15rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.35rem;
+}
+
+.wt-cobrand-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
+
+.wt-cobrand-alaraby {
+  background: #020836;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid rgba(117, 214, 232, 0.38);
+}
+
+.wt-cobrand-logo-alaraby {
+  height: 102px;
+  width: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+.wt-cobrand-promedia-close {
+  background: #ffffff;
+  padding: 1rem 1.85rem;
+}
+
+.wt-cobrand-x {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--accent-orange, #FF7A00);
+  line-height: 1;
+}
+
+@media (max-width: 600px) {
+  .nav-alaraby-logo {
+    height: 24px;
+    width: 24px;
+  }
+  .wt-cobrand-lockup {
+    gap: 0.75rem;
+  }
+  .wt-cobrand-logo-alaraby {
+    height: 76px;
+  }
+  .wt-cobrand-x {
+    font-size: 1.45rem;
+  }
+}
